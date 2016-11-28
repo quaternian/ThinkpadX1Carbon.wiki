@@ -11,14 +11,14 @@ quaternian@slimjim.nowhere.network
 
 Installed VLC and some movies for watching
 
-  # apt-get install vlc
-  $ cp /media/Videos/* ~/Videos
+    # apt-get install vlc
+    $ cp /media/Videos/* ~/Videos
 
 Set up github and do hello-world walkthrough. Clone me into ~/hello-world
 
-  # apt-get install git
-  $ git clone https://github.com/quaternian/hello-world.git
+    # apt-get install git
+    $ git clone https://github.com/quaternian/hello-world.git
 
 An install script should go here? Something like
 
-  $ cd hello-world && ./install.sh
+    $ cd hello-world && ./install.sh
